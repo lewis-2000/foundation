@@ -471,6 +471,10 @@ footer {
 
 /* RESPONSIVE */
 @media (max-width: 768px) {
+  body.home-page {
+    padding-top: 0;
+  }
+
   body {
     padding-top: 70px;
   }
