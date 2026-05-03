@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About - Nahodha Rising</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <header class="navbar">
+      <div class="nav-container">
+        <!-- LOGO -->
+        <div class="logo">
+          <img src="assets/logo.jpeg" alt="Nahodha Rising Logo" />
+          <span>Nahodha Rising</span>
+        </div>
+
+        <!-- NAV LINKS -->
+        <nav class="nav-links" id="navLinks">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="impact.html">Impact</a>
+          <a href="get-involved.html" class="cta-link">Get Involved</a>
+        </nav>
+
+        <!-- MOBILE TOGGLE -->
+        <div class="menu-toggle" id="menuToggle">☰</div>
+      </div>
+    </header>
+
+    <section class="page-top">
+      <h1>About Nahodha Rising</h1>
+      <p>
+        Nahodha Rising Foundation was created to address a growing gap in Kenyan
+        society — the lack of structured guidance for boys. While Kenya has made
+        great strides in girls' education and women's empowerment, many boys
+        navigate adolescence without mentorship, emotional support, or clear
+        pathways to responsible manhood.
+      </p>
+
+      <h2>Our Story</h2>
+      <p>
+        We began our work in Nairobi's inner-city communities and have expanded
+        to regions including Nakuru, Kisumu, and Eldoret. Through partnerships
+        with local schools and community centers, we've reached over 500 boys
+        across Kenya, with strong presence in neighborhoods like Kayole,
+        Mathare, and Kibera.
+      </p>
+
+      <h2>Our Mission</h2>
+      <p>
+        To guide boys into becoming responsible, confident, and purpose-driven
+        men who contribute positively to their families, communities, and
+        nation.
+      </p>
+
+      <h2>Our Approach</h2>
+      <ul>
+        <li>
+          ✓ <strong>Mentorship:</strong> Pairing boys with trained male mentors
+          from their communities
+        </li>
+        <li>
+          ✓ <strong>Life Skills Training:</strong> Financial literacy, emotional
+          intelligence, and healthy relationships
+        </li>
+        <li>
+          ✓ <strong>Emotional and Mental Support:</strong> Addressing trauma,
+          substance abuse, and identity struggles
+        </li>
+        <li>
+          ✓ <strong>Community-Based Engagement:</strong> Working with local
+          schools, churches, and youth centers
+        </li>
+      </ul>
+
+      <div class="contact-info">
+        <h3>Get In Touch</h3>
+        <p>
+          <strong>Email:</strong>
+          <a href="mailto:hello@foundaion.org">hello@foundaion.org</a>
+        </p>
+        <p><strong>Phone:</strong> +254 701 234 567</p>
+        <p><strong>Location:</strong> Nairobi, Kenya</p>
+      </div>
+
+      <div class="map-card">
+        <h3>Where we’re based</h3>
+        <iframe
+          class="map-frame"
+          title="Nairobi, Kenya map"
+          src="https://www.openstreetmap.org/export/embed.html?bbox=36.717%2C-1.329%2C36.918%2C-1.229&layer=mapnik&marker=-1.2921%2C36.8219"
+          loading="lazy"
+        ></iframe>
+        <p>
+          Our work is coordinated from Nairobi as we connect with schools,
+          mentors, and community partners across the city and beyond.
+        </p>
+      </div>
+    </section>
+
+    <script>
+      document.getElementById("menuToggle").onclick = () =>
+        document.getElementById("navLinks").classList.toggle("active");
+    </script>
+  </body>
+</html>

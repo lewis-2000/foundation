@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Impact - Nahodha Rising</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <header class="navbar">
+      <div class="nav-container">
+        <!-- LOGO -->
+        <div class="logo">
+          <img src="assets/logo.jpeg" alt="Nahodha Rising Logo" />
+          <span>Nahodha Rising</span>
+        </div>
+
+        <!-- NAV LINKS -->
+        <nav class="nav-links" id="navLinks">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="impact.html">Impact</a>
+          <a href="get-involved.html" class="cta-link">Get Involved</a>
+        </nav>
+
+        <!-- MOBILE TOGGLE -->
+        <div class="menu-toggle" id="menuToggle">☰</div>
+      </div>
+    </header>
+
+    <section class="page-top">
+      <h1>Our Impact</h1>
+      <p>
+        We are building a future where boys grow into strong, responsible men
+        who shape Kenya's destiny.
+      </p>
+
+      <div class="grid">
+        <div class="card">
+          <h2>500+</h2>
+          <p>Boys mentored across Kenya</p>
+        </div>
+
+        <div class="card">
+          <h2>10+</h2>
+          <p>
+            School & community partnerships in Nairobi, Nakuru, Kisumu, Eldoret
+          </p>
+        </div>
+
+        <div class="card">
+          <h2>20+</h2>
+          <p>Trained mentors from local communities</p>
+        </div>
+      </div>
+
+      <!-- small thumbnail grid -->
+      <div class="impact-grid" aria-label="Impact thumbnails">
+        <img src="assets/I.webp" alt="Mentorship session" />
+        <img src="assets/M.jpg" alt="Sports day" />
+        <img src="assets/Z.jpg" alt="Community outreach" />
+      </div>
+
+      <h2>Real Stories from Kenya</h2>
+      <p>
+        <strong>James from Kayole:</strong> "Through mentorship, I learned I
+        could be more than what my circumstances dictated. Now I'm in Form 4
+        with a plan for university."
+      </p>
+      <p>
+        <strong>David from Kibera:</strong> "The program taught me how to manage
+        money and make better decisions. I'm now helping my mother and my
+        younger brothers."
+      </p>
+      <p>
+        <strong>Kariuki from Mathare:</strong> "I found a father figure here.
+        The emotional support changed my life — I'm no longer angry at the
+        world."
+      </p>
+
+      <h2>Long-Term Vision</h2>
+      <p>
+        To create a generation of emotionally strong, purpose-driven young men
+        across Kenya who positively impact their families, communities, and the
+        nation. Our goal is to expand to 15 counties by 2026 and mentor 2,000+
+        boys.
+      </p>
+
+      <!-- extended gallery -->
+      <div class="impact-extended" aria-label="Extended impact gallery">
+        <img src="assets/I.webp" alt="Mentorship circle" />
+        <img src="assets/M.jpg" alt="Life skills workshop" />
+        <img src="assets/Z.jpg" alt="School support" />
+        <img src="assets/I.webp" alt="Community event" />
+      </div>
+    </section>
+
+    <script>
+      document.getElementById("menuToggle").onclick = () =>
+        document.getElementById("navLinks").classList.toggle("active");
+    </script>
+  </body>
+</html>
